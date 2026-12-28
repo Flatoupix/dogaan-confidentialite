@@ -12,14 +12,14 @@ h1{font-size:28px;line-height:1.2;margin:0 0 4px}h2{font-size:19px;margin:28px 0
 </style>
 </head>
 <body>
-<main>
+<main lang="fr">
 <h1>Politique de confidentialité de Dogaan</h1>
-<p class="date">En vigueur depuis le 27 décembre 2026. Elle concerne le jeu Dogaan pour Android (fr.flatoupix.dogaan), édité par Flatoupix.</p>
+<p class="date">En vigueur depuis le 27 décembre 2026. Elle concerne le jeu Dogaan pour Android (com.gamedave.dogaan), édité par Flatoupix.</p>
 <p><strong>Dogaan ne collecte, ne transmet et ne partage aucune donnée personnelle.</strong></p>
 <h2>Fonctionnement hors connexion</h2>
 <p>Le jeu ne se connecte pas à Internet : il ne demande pas l'autorisation d'accès au réseau. Il ne contient ni publicité, ni achat, ni compte à créer, ni outil de mesure d'audience, ni service tiers.</p>
 <h2>Ce qui est enregistré sur ton appareil</h2>
-<p>Le jeu enregistre ta progression (scores, missions, véhicules débloqués) et tes réglages (son, style visuel) dans son espace de stockage, sur ton appareil. L'éditeur n'y a pas accès.</p>
+<p>Le jeu enregistre ta progression (scores, missions, véhicules débloqués) et tes réglages (son, langue) dans son espace de stockage, sur ton appareil. L'éditeur n'y a pas accès.</p>
 <p>Si la sauvegarde Android est activée sur ton appareil, Google peut en garder une copie dans ton propre compte Google, selon tes réglages. L'éditeur n'y a pas accès non plus.</p>
 <h2>Autorisations</h2>
 <p>La seule autorisation utilisée est la vibration.</p>
@@ -30,5 +30,33 @@ h1{font-size:28px;line-height:1.2;margin:0 0 4px}h2{font-size:19px;margin:28px 0
 <h2>Modifications et contact</h2>
 <p>Si le jeu change sur ces points, cette page sera mise à jour avant. Pour toute question, écris à l'adresse de contact indiquée sur la fiche Google Play de Dogaan.</p>
 </main>
+<main lang="en">
+<h1>Dogaan privacy policy</h1>
+<p class="date">Effective December 27, 2026. This policy covers Dogaan for Android (com.gamedave.dogaan), published by Flatoupix.</p>
+<p><strong>Dogaan does not collect, transmit or share any personal data.</strong></p>
+<h2>Offline play</h2>
+<p>The game does not connect to the internet or request network access. It has no ads, purchases, accounts, analytics or third-party services.</p>
+<h2>What’s stored on your device</h2>
+<p>The game saves your progress (scores, missions, unlocked vehicles) and preferences (sound, language) in its own storage on your device. The publisher cannot access them.</p>
+<p>If Android backup is enabled on your device, Google may keep a copy in your own Google Account, depending on your settings. The publisher cannot access that copy either.</p>
+<h2>Permissions</h2>
+<p>The game only uses permission to vibrate your device.</p>
+<h2>Keeping and deleting your data</h2>
+<p>Your game data stays on your device until you delete it. To remove it, clear Dogaan’s app data in Android settings or uninstall the game. You can manage any backups in your Google Account settings.</p>
+<h2>Children</h2>
+<p>The game collects no data from players of any age.</p>
+<h2>Changes and contact</h2>
+<p>This page will be updated before any changes to these practices take effect. For questions, use the contact email on Dogaan’s Google Play listing.</p>
+</main>
+<script>
+try {
+  if (localStorage.getItem('dogaan.lang') === 'en') {
+    document.documentElement.lang = 'en';
+    document.querySelector('main[lang=fr]').hidden = true;
+    document.querySelector('main[lang=en]').hidden = false;
+    document.title = 'Dogaan privacy policy';
+  }
+} catch { }
+</script>
 </body>
 </html>
